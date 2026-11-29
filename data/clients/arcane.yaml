@@ -1,0 +1,11 @@
+---
+apiVersion: terraform.techtales.io/v1alpha1
+kind: PocketIdClient
+metadata:
+  name: arcane
+spec:
+  callbackUrls:
+    - https://arcane.techtales.io/auth/oidc/callback
+  groups:
+    - privileged-users
+  launchUrl: https://arcane.techtales.io
